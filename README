@@ -1,0 +1,23 @@
+StumbleAdder
+===========
+
+Setup
+-----
+
+1. Install required Python packages:
+   ```
+   pip install requests python-dotenv
+   ```
+
+2. Move the `example.env` into `.env`
+
+Usage
+-----
+
+```
+python3 main.py VICTIM_USERNAME 
+```
+
+Notes
+-----
+-  Before running script change the username from "username" to whatever you want as long as its 8 characters or less
